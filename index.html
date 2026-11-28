@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luiz Antunes · Senior QA Automation Engineer · Agentes de IA</title>
+  <meta name="description" content="Luiz Antunes, Senior QA Automation Engineer na Inmetrics. Agentes de IA para qualidade, Playwright, Appium, testes de API e CI/CD.">
+  <meta property="og:title" content="Luiz Antunes · Senior QA Automation Engineer">
+  <meta property="og:description" content="Agentes de qualidade, do requisito ao relatório. Playwright, Appium, API e CI/CD.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F1EFE8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ============ TOP BAR ============ -->
+  <header class="bar">
+    <a class="logo" href="#hello" data-go="0">LA<span>/</span></a>
+    <nav class="nav" id="nav" aria-label="Seções">
+      <a href="#agent" data-go="1"><b>01</b> <span data-i18n="nav.1"></span></a>
+      <a href="#play" data-go="2"><b>02</b> <span data-i18n="nav.2"></span></a>
+      <a href="#offline" data-go="3"><b>03</b> <span data-i18n="nav.3"></span></a>
+      <a href="#now" data-go="4"><b>04</b> <span data-i18n="nav.4"></span></a>
+      <a href="#auvo" data-go="5"><b>05</b> <span data-i18n="nav.5"></span></a>
+      <a href="#records" data-go="6"><b>06</b> <span data-i18n="nav.6"></span></a>
+      <a href="#path" data-go="7"><b>07</b> <span data-i18n="nav.7"></span></a>
+      <a href="#stack" data-go="8"><b>08</b> <span data-i18n="nav.8"></span></a>
+      <a href="#method" data-go="9"><b>09</b> <span data-i18n="nav.9"></span></a>
+      <a href="#certs" data-go="10"><b>10</b> <span data-i18n="nav.10"></span></a>
+      <a href="#contact" data-go="11"><b>11</b> <span data-i18n="nav.11"></span></a>
+    </nav>
+    <div class="bar-right">
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i>Menu</button>
+      <div class="lang" role="group" aria-label="Idioma">
+        <button type="button" data-lang="en">EN</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="pt">PT</button>
+      </div>
+      <span class="clock"><b>SÃO PAULO</b> <span id="clock">--:--:--</span></span>
+      <button type="button" class="term-btn" id="term-open"><span>&gt;_</span> terminal <kbd>/</kbd></button>
+    </div>
+  </header>
+  <nav class="menu" id="menu" hidden aria-label="Menu"></nav>
+
+  <main id="track">
+    <!-- 00 HELLO -->
+    <section class="panel hello" id="hello" data-label="00" data-i18n-label="rail.0">
+      <div class="hello-text">
+        <p class="status"><i class="dot"></i><span data-i18n="hero.status"></span></p>
+        <h1 class="name">
+          <span class="n1">Luiz</span>
+          <span class="n2"><em>Antunes</em><small>QA · SDET · AI</small></span>
+        </h1>
+        <p class="lead" data-i18n="hero.lead"></p>
+        <ul class="chips">
+          <li><b>12+</b> <span data-i18n="hero.c1"></span></li>
+          <li><b>7</b> <span data-i18n="hero.c2"></span></li>
+          <li class="acc" data-i18n="hero.c3"></li>
+        </ul>
+        <div class="ctas">
+          <a class="btn solid" href="#contact" data-go="11" data-i18n="hero.cta1"></a>
+          <a class="btn" href="#records" data-go="6" data-i18n="hero.cta2"></a>
+        </div>
+      </div>
+      <div class="hello-art">
+        <canvas id="pyramid" aria-hidden="true"></canvas>
+        <p class="pyr-read"><span id="pyr-yaw">YAW 0°</span><span id="pyr-runs">RUNS 0</span><span data-i18n="pyr.drag"></span></p>
+        <p class="side"><span data-i18n="side"></span> <i></i></p>
+      </div>
+    </section>
+
+    <!-- 01 AGENT -->
+    <section class="panel split" id="agent" data-label="01" data-i18n-label="nav.1">
+      <div class="copy">
+        <p class="kicker">01</p>
+        <h2 data-i18n="agent.h"></h2>
+        <p class="body" data-i18n="agent.body"></p>
+        <p class="body small" data-i18n="agent.try"></p>
+      </div>
+      <div class="win wide" id="agent-win">
+        <div class="win-bar"><i></i><i></i><i></i><span>quality-agent · playwright</span><em data-i18n="agent.note"></em></div>
+        <div class="agent-top">
+          <div class="rules" id="rules" role="radiogroup"></div>
+          <button type="button" class="btn solid" id="agent-run" data-i18n="agent.run"></button>
+        </div>
+        <div class="kpis">
+          <div><span data-i18n="agent.k1"></span><b id="k-sc">0</b></div>
+          <div><span data-i18n="agent.k2"></span><b id="k-sp">0</b></div>
+          <div><span data-i18n="agent.k3"></span><b id="k-ok" class="g">0</b></div>
+          <div><span data-i18n="agent.k4"></span><b id="k-ko" class="r">0</b></div>
+          <div><span data-i18n="agent.k5"></span><b id="k-t">0.0s</b></div>
+        </div>
+        <div class="agent-body">
+          <pre class="log" id="agent-log" aria-live="polite"></pre>
+          <div class="code-wrap">
+            <div class="code-tab" id="code-file">spec.ts</div>
+            <pre class="code" id="agent-code"></pre>
+          </div>
+        </div>
+        <div class="bug" id="agent-bug" hidden>
+          <b>BUG-<span id="bug-id"></span></b>
+          <span id="bug-title"></span>
+          <small data-i18n="agent.sev"></small>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 PLAY -->
+    <section class="panel split" id="play" data-label="02" data-i18n-label="nav.2">
+      <div class="copy">
+        <p class="kicker">02</p>
+        <h2 data-i18n="game.h"></h2>
+        <p class="body" data-i18n="game.body"></p>
+        <button type="button" class="btn solid" id="game-start" data-i18n="game.start"></button>
+      </div>
+      <div class="win wide">
+        <div class="win-bar"><i></i><i></i><i></i><span>flaky-hunter.exe · ci run <b id="run-id">#0000</b></span><em data-i18n="game.saved"></em></div>
+        <div class="kpis">
+          <div><span data-i18n="game.k1"></span><b id="g-score">0</b></div>
+          <div><span data-i18n="game.k2"></span><b id="g-time">30s</b></div>
+          <div><span data-i18n="game.k3"></span><b id="g-best">0</b></div>
+          <div><span data-i18n="game.k4"></span><b id="g-acc">–</b></div>
+        </div>
+        <div class="grid-tests" id="tests"></div>
+        <div class="game-foot">
+          <pre class="game-log" id="game-log"></pre>
+          <span class="legend" data-i18n="game.legend"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 OFFLINE -->
+    <section class="panel split" id="offline" data-label="03" data-i18n-label="nav.3">
+      <div class="copy">
+        <p class="kicker">03</p>
+        <h2 data-i18n="off.h"></h2>
+        <p class="body" data-i18n="off.body"></p>
+        <dl class="facts">
+          <dt data-i18n="off.edu"></dt>
+          <dd data-i18n="off.e1"></dd>
+          <dd data-i18n="off.e2"></dd>
+          <dt data-i18n="off.lang"></dt>
+          <dd data-i18n="off.l"></dd>
+        </dl>
+      </div>
+      <div class="win">
+        <div class="win-bar"><i></i><i></i><i></i><span>~/luiz · offline</span></div>
+        <div class="offline-list" id="offline-list"></div>
+      </div>
+    </section>
+
+    <!-- 04 NOW -->
+    <section class="panel split" id="now" data-label="04" data-i18n-label="nav.4">
+      <div class="copy">
+        <p class="kicker">04</p>
+        <h2 data-i18n="now.h"></h2>
+        <p class="body" data-i18n="now.body"></p>
+        <ol class="steps-mini" id="now-steps"></ol>
+        <p class="body small" data-i18n="now.prev"></p>
+      </div>
+      <div class="win map-win">
+        <div class="win-bar"><i></i><i></i><i></i><span>quality.map · inmetrics</span></div>
+        <div class="map" id="map"></div>
+      </div>
+    </section>
+
+    <!-- 05 AUVO -->
+    <section class="panel split" id="auvo" data-label="05" data-i18n-label="nav.5">
+      <div class="copy">
+        <p class="kicker">05</p>
+        <h2 data-i18n="auvo.h"></h2>
+        <p class="body" data-i18n="auvo.body"></p>
+        <ul class="ticks" id="auvo-k"></ul>
+      </div>
+      <div class="win wide">
+        <div class="win-bar"><i></i><i></i><i></i><span>auvo-ci · pipeline replay</span><button type="button" class="link" id="auvo-replay" data-i18n="auvo.replay"></button></div>
+        <div class="pipe" id="pipe"></div>
+        <div class="metrics" id="metrics"></div>
+        <pre class="pipe-log" id="pipe-log"></pre>
+      </div>
+    </section>
+
+    <!-- 06 RECORDS (dark) -->
+    <section class="panel dark records" id="records" data-label="06" data-i18n-label="nav.6">
+      <canvas class="waves" id="waves" aria-hidden="true"></canvas>
+      <div class="copy">
+        <p class="kicker">06</p>
+        <h2 data-i18n="rec.h"></h2>
+      </div>
+      <div class="rec-grid" id="rec-grid">
+        <article class="rec big">
+          <b class="acc" data-i18n="rec.big"></b>
+          <p data-i18n="rec.bigd"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 07 PATH -->
+    <section class="panel path" id="path" data-label="07" data-i18n-label="nav.7">
+      <div class="path-head">
+        <p class="kicker">07</p>
+        <h2 data-i18n="path.h"></h2>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- 08 STACK -->
+    <section class="panel stack" id="stack" data-label="08" data-i18n-label="nav.8">
+      <div class="copy">
+        <p class="kicker">08</p>
+        <h2 data-i18n="stack.h"></h2>
+      </div>
+      <div class="stack-grid" id="stack-grid"></div>
+    </section>
+
+    <!-- 09 METHOD -->
+    <section class="panel method" id="method" data-label="09" data-i18n-label="nav.9">
+      <div class="copy">
+        <p class="kicker">09</p>
+        <h2 data-i18n="method.h"></h2>
+        <p class="body" data-i18n="method.body"></p>
+      </div>
+      <div class="method-row" id="method-row"></div>
+    </section>
+
+    <!-- 10 CERTS -->
+    <section class="panel split" id="certs" data-label="10" data-i18n-label="nav.10">
+      <div class="copy">
+        <p class="kicker">10</p>
+        <h2 data-i18n="certs.h"></h2>
+        <p class="body" data-i18n="certs.body"></p>
+        <a class="mono-link" href="https://www.linkedin.com/in/luizrantunes/details/certifications/" target="_blank" rel="noopener" data-i18n="certs.link"></a>
+      </div>
+      <div class="win wide">
+        <div class="win-bar"><i></i><i></i><i></i><span>certs.json · <b id="cert-n">13</b> items</span></div>
+        <div class="filters" id="filters" role="group"></div>
+        <ul class="ledger" id="ledger"></ul>
+      </div>
+    </section>
+
+    <!-- 11 CONTACT -->
+    <section class="panel contact" id="contact" data-label="11" data-i18n-label="nav.11">
+      <div class="copy">
+        <p class="kicker">11</p>
+        <h2 class="huge" data-i18n="contact.h"></h2>
+        <p class="body" data-i18n="contact.body"></p>
+        <ul class="links">
+          <li><a href="mailto:luizrantunes@outlook.com"><span data-i18n="contact.email"></span><b>luizrantunes@outlook.com</b><i>↗</i></a></li>
+          <li><a href="https://www.linkedin.com/in/luizrantunes" target="_blank" rel="noopener"><span>LinkedIn</span><b>in/luizrantunes</b><i>↗</i></a></li>
+          <li><a href="https://wa.me/5511981505033" target="_blank" rel="noopener"><span data-i18n="contact.wa"></span><b data-i18n="contact.wa2"></b><i>↗</i></a></li>
+          <li><a href="https://antunesti.com/" target="_blank" rel="noopener"><span data-i18n="contact.site"></span><b>antunesti.com</b><i>↗</i></a></li>
+        </ul>
+        <p class="foot" data-i18n="foot"></p>
+      </div>
+      <svg class="target" id="target" viewBox="0 0 400 400" aria-hidden="true"></svg>
+    </section>
+  </main>
+
+  <!-- ============ BOTTOM RAIL ============ -->
+  <footer class="rail">
+    <span class="rail-label" id="rail-label">00 Olá</span>
+    <span class="rail-track"><i id="rail-fill"></i></span>
+    <button type="button" class="rail-next" id="rail-next"><span data-i18n="rail.next"></span> →</button>
+  </footer>
+
+  <!-- ============ TERMINAL ============ -->
+  <div class="term" id="term" hidden>
+    <div class="term-box" role="dialog" aria-modal="true" aria-labelledby="term-title">
+      <div class="win-bar dark-bar"><i></i><i></i><i></i><span id="term-title" data-i18n="term.title"></span><button type="button" class="link" id="term-close">esc</button></div>
+      <pre class="term-out" id="term-out"></pre>
+      <form class="term-in" id="term-form"><span>&gt;</span><input id="term-input" autocomplete="off" spellcheck="false" aria-label="comando"></form>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
