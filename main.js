@@ -46,8 +46,8 @@
 
   const STACK = {
     auto: ["Robot Framework", "Playwright", "TypeScript", "JavaScript", "Appium", "Jest", "Ruby"],
-    ai: ["Claude Code", "MCP", "Agent Skills", "Claude API", "Agentic QA","Prompt engineering"],
-    api: ["Postman", "Swagger / OpenAPI", "SQL", "MongoDB", "RabbitMQ", "DBeaver"],
+    ai: ["GitHub Copilot", "Claude Code", "Gemini", "MCP", "Multi-LLM orchestration", "Context engineering", "Agent Skills", "Agentic QA"],
+    api: ["Bruno", "Postman", "Swagger / OpenAPI", "SQL Server", "MongoDB", "RabbitMQ", "DBeaver"],
     ci: ["CI/CD", "Jenkins", "Git", "Grafana", "Zabbix"],
     dev: ["C#", ".NET", "Python", "AWS Lambda", "Android Studio", "Xcode"],
     mgmt: ["Jira", "Zephyr", "Confluence", "Scrum", "Lean Six Sigma", "ITIL"]

@@ -10,25 +10,25 @@ window.I18N = {
     "side": "O site anda de lado",
 
     "hero.status": "Senior QA Automation Engineer · Inmetrics",
-    "hero.lead": "Engenheiro de qualidade que trata teste como produto. Desenho frameworks de automação em Playwright, TypeScript e Robot Framework, testo mobile com Appium, valido APIs e bancos de dados contra contrato e regra de negócio, e coloco agentes de IA para gerar cenários, escrever specs e medir a qualidade a cada build.",
-    "hero.c1": "anos em tecnologia", "hero.c2": "certificações em IA desde 2025", "hero.c3": "Web · Mobile · API · DB",
+    "hero.lead": "Engenheiro de qualidade que trata teste como produto. Monto o harness de IA para qualidade: um orquestrador no GitHub Copilot que aciona Claude e Gemini via MCP e agentes por domínio de negócio. Do card do Jira saem cenários, automações em Robot Framework e Playwright, execução e evidência. Eu valido a regra de negócio e reviso tudo antes de subir.",
+    "hero.c1": "anos em tecnologia", "hero.c2": "certificações em IA desde 2025", "hero.c3": "Web · API · DB · IA",
     "hero.cta1": "Vamos conversar", "hero.cta2": "Ver os recordes →",
     "pyr.drag": "ARRASTE PARA GIRAR",
-    "pyr.layers": ["Unitário · Jest", "API · Robot + contrato", "Integração · banco e filas", "E2E web · Playwright", "Mobile · Appium", "Exploratório"],
+    "pyr.layers": ["Unitário · Jest", "API · Robot + contrato", "Integração · banco e filas", "E2E web · Playwright", "Regressão · Robot no CI", "Exploratório"],
 
-    "agent.h": "Agentes de qualidade, <em>do requisito ao relatório.</em>",
-    "agent.body": "Um agente lê a regra de negócio e o contrato da API, propõe os cenários felizes, de borda e negativos, escreve o spec em Playwright, executa no pipeline e devolve o bug com evidência. Eu reviso, corto redundância e decido o que entra na regressão.",
+    "agent.h": "Agentes de qualidade, <em>do card do Jira à evidência.</em>",
+    "agent.body": "O orquestrador lê o card, a regra de negócio e o contrato da API, propõe os cenários felizes, de borda e negativos, registra no Zephyr, cria ou atualiza a automação, executa no pipeline e devolve o bug com evidência. Eu valido a regra, corto redundância e decido o que entra na regressão.",
     "agent.try": "Escolha uma regra e rode o agente.",
     "agent.rules": ["Transferência ≥ R$ 1.000 exige 2FA", "OS só fecha com assinatura e foto", "Cupom: 7 dias, 1 uso por CPF"],
     "agent.run": "Rodar agente", "agent.again": "Rodar de novo",
     "agent.k1": "cenários", "agent.k2": "specs", "agent.k3": "passou", "agent.k4": "falhou", "agent.k5": "duração",
     "agent.idle": "Aguardando uma regra de negócio.",
     "agent.log": [
-      "[1/5] lendo regra de negócio + contrato OpenAPI ({api})",
-      "[2/5] {n} cenários gerados: 2 de borda, 1 negativo, 1 de regressão",
+      "[1/5] lendo card do Jira + regra de negócio + contrato OpenAPI ({api})",
+      "[2/5] {n} cenários registrados no Zephyr: 2 de borda, 1 negativo, 1 de regressão",
       "[3/5] spec escrito: {file}",
       "[4/5] executando no CI · chromium · 4 workers",
-      "[5/5] 3 passaram · 1 falhou · bug aberto com trace, vídeo e passos"
+      "[5/5] 3 passaram · 1 falhou · ciclo no Zephyr atualizado · bug aberto com evidência"
     ],
     "agent.bug": "Bug aberto",
     "agent.sev": "Severidade alta · evidência: trace.zip, video.webm, passos para reproduzir",
@@ -55,9 +55,9 @@ window.I18N = {
     "off.edu": "Formação", "off.e1": "Bacharelado em Tecnologia da Informação, UNINOVE (2015–2017)", "off.e2": "Comunicação Social, Publicidade e Propaganda, UNINOVE (2013–2014)",
     "off.lang": "Idiomas", "off.l": "Português nativo · Inglês profissional · Espanhol básico",
 
-    "now.h": "Senior QA Automation Engineer na Inmetrics. <em>Desde julho de 2026, quase um AI FDE.</em>",
-    "now.body": "Atuo como um Forward Deployed Engineer de IA dentro de qualidade: entro no produto do cliente, aprendo o domínio e as regras, e transformo esse conhecimento em agentes que geram cenários, automações e testes confiáveis. No dia a dia, construo com Robot Framework automações orquestradas por agentes para APIs, banco de dados e integrações: contrato, massa de dados, validação de persistência e regressão rodando sozinhos no pipeline.",
-    "now.s": ["Descoberta de domínio", "Agentes geram cenários", "Robot: API e banco de dados", "Regressão contínua"],
+    "now.h": "Senior QA Automation Engineer na Inmetrics. <em>Desde julho de 2026, construindo o harness de IA para qualidade.</em>",
+    "now.body": "Preparo o contexto, os agentes e o fluxo para que a IA trabalhe em qualidade com segurança. O GitHub Copilot no VS Code é o orquestrador e aciona Claude e Gemini via MCP, junto com agentes especializados por domínio de negócio, alimentados com a documentação e as regras do time. A partir do card, eles desenham os cenários, registram no Zephyr, criam ou atualizam as automações em Robot Framework para APIs, SQL Server e integrações, executam o ciclo e anexam as evidências. Eu valido a regra de negócio e reviso tudo antes de subir.",
+    "now.s": ["Contexto do negócio", "Orquestrador + agentes", "Robot: API e banco de dados", "Ciclo e evidência no Zephyr"],
     "now.prev": "Antes: QA Automation Engineer na Auvo (2023–2026) e quatro anos na Neon, do atendimento ao QA e à engenharia de software.",
     "now.center": "Agentes de qualidade",
     "now.nodes": ["Regras de negócio", "Contratos OpenAPI", "Robot Framework", "APIs REST", "Banco de dados", "Pipeline CI/CD", "Métricas", "Jira · Zephyr"],
@@ -95,7 +95,7 @@ window.I18N = {
       ["Sócio-embaixador", "Maior premiação da empresa. Disseminei a cultura e conduzi melhorias organizacionais em vários times."],
       ["Software Engineer", "APIs em C# e .NET, funções serverless em AWS Lambda com Python e testes unitários em tudo que entreguei."],
       ["QA Automation Engineer", "Automação do zero com Playwright, Appium e API. Pipeline CI/CD executada por agentes, com métricas de qualidade."],
-      ["Senior QA Automation Engineer", "Robot Framework com agentes de IA automatizando APIs, banco de dados e integrações, da massa de dados à regressão. Quase um AI Forward Deployed Engineer."]
+      ["Senior QA Automation Engineer", "Robot Framework com agentes de IA automatizando APIs, banco de dados e integrações, da massa de dados à regressão. Harness de IA: Copilot orquestrando Claude e Gemini via MCP."]
     ],
 
     "stack.h": "Stack de trabalho. <em>Ferramentas que uso de verdade, não uma lista de desejos.</em>",
@@ -123,7 +123,7 @@ window.I18N = {
     "term.title": "terminal · luiz@portfolio",
     "term.hello": "Digite help para ver os comandos.",
     "term.help": "help · whoami · skills · certs · contato · ir <0-11> · test · clear · exit",
-    "term.whoami": "Luiz Antunes. Senior QA Automation Engineer na Inmetrics. Agentes de IA, Robot Framework, Playwright, Appium, CI/CD. São Paulo.",
+    "term.whoami": "Luiz Antunes. Senior QA Automation Engineer na Inmetrics. Harness de IA para qualidade (Copilot, Claude, Gemini, MCP), Robot Framework, Playwright, CI/CD. São Paulo.",
     "term.unknown": "comando não encontrado: {c}. Digite help.",
     "term.go": "indo para o painel {n}…"
   },
@@ -137,25 +137,25 @@ window.I18N = {
     "side": "This site moves sideways",
 
     "hero.status": "Senior QA Automation Engineer · Inmetrics",
-    "hero.lead": "A quality engineer who treats testing as a product. I design automation frameworks in Playwright, TypeScript and Robot Framework, test mobile with Appium, validate APIs and databases against contracts and business rules, and put AI agents to work generating scenarios, writing specs and measuring quality on every build.",
-    "hero.c1": "years in tech", "hero.c2": "AI certifications since 2025", "hero.c3": "Web · Mobile · API · DB",
+    "hero.lead": "A quality engineer who treats testing as a product. I build the AI harness for quality: a GitHub Copilot orchestrator that calls Claude and Gemini through MCP, plus domain-specific agents. From a Jira ticket come scenarios, Robot Framework and Playwright automation, execution and evidence. I validate the business rule and review everything before it ships.",
+    "hero.c1": "years in tech", "hero.c2": "AI certifications since 2025", "hero.c3": "Web · API · DB · IA",
     "hero.cta1": "Let's talk", "hero.cta2": "See the records →",
     "pyr.drag": "DRAG TO ROTATE",
-    "pyr.layers": ["Unit · Jest", "API · Robot + contract", "Integration · DB & queues", "E2E web · Playwright", "Mobile · Appium", "Exploratory"],
+    "pyr.layers": ["Unit · Jest", "API · Robot + contract", "Integration · DB & queues", "E2E web · Playwright", "Regression · Robot in CI", "Exploratory"],
 
-    "agent.h": "Quality agents, <em>from requirement to report.</em>",
-    "agent.body": "An agent reads the business rule and the API contract, proposes happy-path, edge and negative scenarios, writes the Playwright spec, runs it in the pipeline and returns the bug with evidence. I review, cut redundancy and decide what goes into regression.",
+    "agent.h": "Quality agents, <em>from Jira ticket to evidence.</em>",
+    "agent.body": "The orchestrator reads the ticket, the business rule and the API contract, proposes happy-path, edge and negative scenarios, registers them in Zephyr, creates or updates the automation, runs it in the pipeline and returns the bug with evidence. I validate the rule, cut redundancy and decide what goes into regression.",
     "agent.try": "Pick a rule and run the agent.",
     "agent.rules": ["Transfer ≥ R$ 1,000 requires 2FA", "Work order closes only with signature + photo", "Coupon: 7 days, 1 use per customer"],
     "agent.run": "Run agent", "agent.again": "Run again",
     "agent.k1": "scenarios", "agent.k2": "specs", "agent.k3": "passed", "agent.k4": "failed", "agent.k5": "duration",
     "agent.idle": "Waiting for a business rule.",
     "agent.log": [
-      "[1/5] reading business rule + OpenAPI contract ({api})",
-      "[2/5] {n} scenarios generated: 2 edge, 1 negative, 1 regression",
+      "[1/5] reading Jira ticket + business rule + OpenAPI contract ({api})",
+      "[2/5] {n} scenarios registered in Zephyr: 2 edge, 1 negative, 1 regression",
       "[3/5] spec written: {file}",
       "[4/5] running in CI · chromium · 4 workers",
-      "[5/5] 3 passed · 1 failed · bug filed with trace, video and steps"
+      "[5/5] 3 passed · 1 failed · Zephyr cycle updated · bug filed with evidence"
     ],
     "agent.bug": "Bug filed",
     "agent.sev": "High severity · evidence: trace.zip, video.webm, repro steps",
@@ -182,9 +182,9 @@ window.I18N = {
     "off.edu": "Education", "off.e1": "B.Sc. in Information Technology, UNINOVE (2015–2017)", "off.e2": "Social Communication, Advertising, UNINOVE (2013–2014)",
     "off.lang": "Languages", "off.l": "Portuguese native · English professional · Spanish basic",
 
-    "now.h": "Senior QA Automation Engineer at Inmetrics. <em>Since July 2026, almost an AI FDE.</em>",
-    "now.body": "I work as an AI Forward Deployed Engineer inside quality: I go into the client's product, learn the domain and the rules, and turn that knowledge into agents that generate reliable scenarios, automation and tests. Day to day, I build agent-orchestrated automation with Robot Framework for APIs, databases and integrations: contracts, test data, persistence checks and regression running on their own in the pipeline.",
-    "now.s": ["Domain discovery", "Agents write scenarios", "Robot: API and database", "Continuous regression"],
+    "now.h": "Senior QA Automation Engineer at Inmetrics. <em>Since July 2026, building the AI harness for quality.</em>",
+    "now.body": "I set up the context, agents and workflow so AI can work on quality safely. GitHub Copilot in VS Code is the orchestrator and calls Claude and Gemini through MCP, along with domain-specific agents grounded in the team's documentation and rules. From a ticket, they design the scenarios, register them in Zephyr, create or update Robot Framework automation for APIs, SQL Server and integrations, run the cycle and attach the evidence. I validate the business rule and review everything before it ships.",
+    "now.s": ["Business context", "Orchestrator + agents", "Robot: API and database", "Cycle and evidence in Zephyr"],
     "now.prev": "Before: QA Automation Engineer at Auvo (2023–2026) and four years at Neon, from customer service to QA to software engineering.",
     "now.center": "Quality agents",
     "now.nodes": ["Business rules", "OpenAPI contracts", "Robot Framework", "REST APIs", "Database", "CI/CD pipeline", "Metrics", "Jira · Zephyr"],
@@ -222,7 +222,7 @@ window.I18N = {
       ["Partner Ambassador", "The company's highest award. Spread the culture and drove organizational improvements across teams."],
       ["Software Engineer", "APIs in C# and .NET, serverless functions on AWS Lambda with Python, and unit tests on everything I shipped."],
       ["QA Automation Engineer", "Automation from scratch with Playwright, Appium and API. Agent-driven CI/CD pipeline with quality metrics."],
-      ["Senior QA Automation Engineer", "Robot Framework with AI agents automating APIs, databases and integrations, from test data to regression. Almost an AI Forward Deployed Engineer."]
+      ["Senior QA Automation Engineer", "Robot Framework with AI agents automating APIs, databases and integrations, from test data to regression. AI harness: Copilot orchestrating Claude and Gemini through MCP."]
     ],
 
     "stack.h": "Working stack. <em>Tools I actually use, not a wish list.</em>",
@@ -250,7 +250,7 @@ window.I18N = {
     "term.title": "terminal · luiz@portfolio",
     "term.hello": "Type help to see the commands.",
     "term.help": "help · whoami · skills · certs · contact · go <0-11> · test · clear · exit",
-    "term.whoami": "Luiz Antunes. Senior QA Automation Engineer at Inmetrics. AI agents, Robot Framework, Playwright, Appium, CI/CD. São Paulo.",
+    "term.whoami": "Luiz Antunes. Senior QA Automation Engineer at Inmetrics. AI harness for quality (Copilot, Claude, Gemini, MCP), Robot Framework, Playwright, CI/CD. São Paulo.",
     "term.unknown": "command not found: {c}. Type help.",
     "term.go": "going to panel {n}…"
   },
@@ -264,25 +264,25 @@ window.I18N = {
     "side": "El sitio anda de lado",
 
     "hero.status": "Senior QA Automation Engineer · Inmetrics",
-    "hero.lead": "Ingeniero de calidad que trata las pruebas como producto. Diseño frameworks de automatización en Playwright, TypeScript y Robot Framework, pruebo mobile con Appium, valido APIs y bases de datos contra contrato y regla de negocio, y pongo agentes de IA a generar escenarios, escribir specs y medir la calidad en cada build.",
-    "hero.c1": "años en tecnología", "hero.c2": "certificaciones en IA desde 2025", "hero.c3": "Web · Mobile · API · DB",
+    "hero.lead": "Ingeniero de calidad que trata las pruebas como producto. Armo el harness de IA para calidad: un orquestador en GitHub Copilot que invoca a Claude y Gemini vía MCP y agentes por dominio de negocio. Del ticket de Jira salen escenarios, automatizaciones en Robot Framework y Playwright, ejecución y evidencia. Yo valido la regla de negocio y reviso todo antes de publicar.",
+    "hero.c1": "años en tecnología", "hero.c2": "certificaciones en IA desde 2025", "hero.c3": "Web · API · DB · IA",
     "hero.cta1": "Hablemos", "hero.cta2": "Ver los récords →",
     "pyr.drag": "ARRASTRA PARA GIRAR",
-    "pyr.layers": ["Unitario · Jest", "API · Robot + contrato", "Integración · base y colas", "E2E web · Playwright", "Mobile · Appium", "Exploratorio"],
+    "pyr.layers": ["Unitario · Jest", "API · Robot + contrato", "Integración · base y colas", "E2E web · Playwright", "Regresión · Robot en CI", "Exploratorio"],
 
-    "agent.h": "Agentes de calidad, <em>del requisito al reporte.</em>",
-    "agent.body": "Un agente lee la regla de negocio y el contrato de la API, propone escenarios felices, de borde y negativos, escribe el spec en Playwright, lo ejecuta en el pipeline y devuelve el bug con evidencia. Yo reviso, recorto redundancia y decido qué entra en la regresión.",
+    "agent.h": "Agentes de calidad, <em>del ticket de Jira a la evidencia.</em>",
+    "agent.body": "El orquestador lee el ticket, la regla de negocio y el contrato de la API, propone escenarios felices, de borde y negativos, los registra en Zephyr, crea o actualiza la automatización, la ejecuta en el pipeline y devuelve el bug con evidencia. Yo valido la regla, recorto redundancia y decido qué entra en la regresión.",
     "agent.try": "Elige una regla y ejecuta el agente.",
     "agent.rules": ["Transferencia ≥ R$ 1.000 exige 2FA", "La orden solo cierra con firma y foto", "Cupón: 7 días, 1 uso por cliente"],
     "agent.run": "Ejecutar agente", "agent.again": "Ejecutar de nuevo",
     "agent.k1": "escenarios", "agent.k2": "specs", "agent.k3": "pasaron", "agent.k4": "fallaron", "agent.k5": "duración",
     "agent.idle": "Esperando una regla de negocio.",
     "agent.log": [
-      "[1/5] leyendo regla de negocio + contrato OpenAPI ({api})",
-      "[2/5] {n} escenarios generados: 2 de borde, 1 negativo, 1 de regresión",
+      "[1/5] leyendo ticket de Jira + regla de negocio + contrato OpenAPI ({api})",
+      "[2/5] {n} escenarios registrados en Zephyr: 2 de borde, 1 negativo, 1 de regresión",
       "[3/5] spec escrito: {file}",
       "[4/5] ejecutando en CI · chromium · 4 workers",
-      "[5/5] 3 pasaron · 1 falló · bug abierto con trace, video y pasos"
+      "[5/5] 3 pasaron · 1 falló · ciclo en Zephyr actualizado · bug abierto con evidencia"
     ],
     "agent.bug": "Bug abierto",
     "agent.sev": "Severidad alta · evidencia: trace.zip, video.webm, pasos para reproducir",
@@ -309,9 +309,9 @@ window.I18N = {
     "off.edu": "Formación", "off.e1": "Licenciatura en Tecnología de la Información, UNINOVE (2015–2017)", "off.e2": "Comunicación Social, Publicidad, UNINOVE (2013–2014)",
     "off.lang": "Idiomas", "off.l": "Portugués nativo · Inglés profesional · Español básico",
 
-    "now.h": "Senior QA Automation Engineer en Inmetrics. <em>Desde julio de 2026, casi un AI FDE.</em>",
-    "now.body": "Trabajo como un Forward Deployed Engineer de IA dentro de calidad: entro al producto del cliente, aprendo el dominio y las reglas, y convierto ese conocimiento en agentes que generan escenarios, automatizaciones y pruebas confiables. En el día a día construyo con Robot Framework automatizaciones orquestadas por agentes para APIs, bases de datos e integraciones: contrato, datos de prueba, validación de persistencia y regresión corriendo solos en el pipeline.",
-    "now.s": ["Descubrimiento de dominio", "Agentes generan escenarios", "Robot: API y base de datos", "Regresión continua"],
+    "now.h": "Senior QA Automation Engineer en Inmetrics. <em>Desde julio de 2026, construyendo el harness de IA para calidad.</em>",
+    "now.body": "Preparo el contexto, los agentes y el flujo para que la IA trabaje en calidad de forma segura. GitHub Copilot en VS Code es el orquestador e invoca a Claude y Gemini vía MCP, junto con agentes especializados por dominio de negocio, alimentados con la documentación y las reglas del equipo. A partir del ticket, diseñan los escenarios, los registran en Zephyr, crean o actualizan las automatizaciones en Robot Framework para APIs, SQL Server e integraciones, ejecutan el ciclo y adjuntan las evidencias. Yo valido la regla de negocio y reviso todo antes de publicar.",
+    "now.s": ["Contexto del negocio", "Orquestador + agentes", "Robot: API y base de datos", "Ciclo y evidencia en Zephyr"],
     "now.prev": "Antes: QA Automation Engineer en Auvo (2023–2026) y cuatro años en Neon, de atención al cliente a QA y a ingeniería de software.",
     "now.center": "Agentes de calidad",
     "now.nodes": ["Reglas de negocio", "Contratos OpenAPI", "Robot Framework", "APIs REST", "Base de datos", "Pipeline CI/CD", "Métricas", "Jira · Zephyr"],
@@ -349,7 +349,7 @@ window.I18N = {
       ["Socio Embajador", "El mayor premio de la empresa. Difundí la cultura e impulsé mejoras organizacionales en varios equipos."],
       ["Software Engineer", "APIs en C# y .NET, funciones serverless en AWS Lambda con Python y pruebas unitarias en todo lo que entregué."],
       ["QA Automation Engineer", "Automatización desde cero con Playwright, Appium y API. Pipeline CI/CD ejecutado por agentes, con métricas de calidad."],
-      ["Senior QA Automation Engineer", "Robot Framework con agentes de IA automatizando APIs, bases de datos e integraciones, de los datos de prueba a la regresión. Casi un AI Forward Deployed Engineer."]
+      ["Senior QA Automation Engineer", "Robot Framework con agentes de IA automatizando APIs, bases de datos e integraciones, de los datos de prueba a la regresión. Harness de IA: Copilot orquestando Claude y Gemini vía MCP."]
     ],
 
     "stack.h": "Stack de trabajo. <em>Herramientas que uso de verdad, no una lista de deseos.</em>",
@@ -377,7 +377,7 @@ window.I18N = {
     "term.title": "terminal · luiz@portfolio",
     "term.hello": "Escribe help para ver los comandos.",
     "term.help": "help · whoami · skills · certs · contacto · ir <0-11> · test · clear · exit",
-    "term.whoami": "Luiz Antunes. Senior QA Automation Engineer en Inmetrics. Agentes de IA, Robot Framework, Playwright, Appium, CI/CD. São Paulo.",
+    "term.whoami": "Luiz Antunes. Senior QA Automation Engineer en Inmetrics. Harness de IA para calidad (Copilot, Claude, Gemini, MCP), Robot Framework, Playwright, CI/CD. São Paulo.",
     "term.unknown": "comando no encontrado: {c}. Escribe help.",
     "term.go": "yendo al panel {n}…"
   }
